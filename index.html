@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apoya Local - Directorio Vecinal</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #2e7d32, #1b5e20); color: white; padding: 4rem 2rem; text-align: center; }
+        .header-content h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .header-content p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 2rem; }
+        .buscador-container input { width: 100%; max-width: 500px; padding: 0.8rem 1.5rem; font-size: 1rem; border: none; border-radius: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); outline: none; }
+        .categorias { display: flex; justify-content: center; gap: 10px; padding: 1.5rem; background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .btn-categoria { background: #e0e0e0; border: none; padding: 8px 16px; border-radius: 20px; cursor: pointer; font-weight: 600; transition: background 0.3s, color 0.3s; }
+        .btn-categoria:hover, .btn-categoria.active { background-color: #2e7d32; color: white; }
+        .directorio { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .tarjeta-negocio { background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); position: relative; display: flex; flex-direction: column; border-top: 5px solid #2e7d32; }
+        .etiqueta { align-self: flex-start; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; padding: 4px 8px; border-radius: 4px; margin-bottom: 1rem; }
+        .alimentos { background: #ffe0b2; color: #e65100; }
+        .servicios { background: #e1f5fe; color: #01579b; }
+        .tiendas { background: #f3e5f5; color: #4a148c; }
+        .tarjeta-negocio h3 { margin-bottom: 0.5rem; color: #1b5e20; }
+        .tarjeta-negocio .descripcion { font-size: 0.95rem; color: #666; margin-bottom: 1rem; flex-grow: 1; }
+        .info-contacto { font-size: 0.85rem; background: #f1f8e9; padding: 10px; border-radius: 6px; margin-bottom: 1.2rem; }
+        .btn-contacto { display: block; text-align: center; background: #25d366; color: white; text-decoration: none; padding: 10px; border-radius: 6px; font-weight: bold; transition: background 0.3s; }
+        .btn-contacto:hover { background: #128c7e; }
+        footer { background: #1b5e20; color: white; text-align: center; padding: 2rem; margin-top: 4rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📍 Apoya Local</h1>
+            <p>Descubre y apoya a los pequeños negocios de nuestro vecindario</p>
+            <div class="buscador-container">
+                <input type="text" id="buscador" placeholder="¿Qué estás buscando hoy? (ej. pan, bici)...">
+            </div>
+        </div>
+    </header>
+    <nav class="categorias">
+        <button class="btn-categoria active">Todos</button>
+        <button class="btn-categoria">Alimentos</button>
+        <button class="btn-categoria">Servicios</button>
+        <button class="btn-categoria">Tiendas</button>
+    </nav>
+    <main class="directorio">
+        <article class="tarjeta-negocio">
+            <span class="etiqueta alimentos">Alimentos</span>
+            <h3>Panadería "Don Pancho"</h3>
+            <p class="descripcion">Pan artesanal, pasteles para eventos y café caliente todas las mañanas.</p>
+            <div class="info-contacto">
+                <p>🕒 <strong>Horario:</strong> 6:00 AM - 8:00 PM</p>
+                <p>📍 <strong>Dirección:</strong> Av. Principal #123</p>
+            </div>
+            <a href="#" class="btn-contacto">Pedir por WhatsApp</a>
+        </article>
+        <article class="tarjeta-negocio">
+            <span class="etiqueta servicios">Servicios</span>
+            <h3>Taller de Bicicletas "Bici-Fix"</h3>
+            <p class="descripcion">Mantenimiento general, reparación de pinchazos y venta de repuestos económicos.</p>
+            <div class="info-contacto">
+                <p>🕒 <strong>Horario:</strong> 9:00 AM - 6:00 PM</p>
+                <p>📍 <strong>Dirección:</strong> Calle Los Olivos #45</p>
+            </div>
+            <a href="#" class="btn-contacto">Consultar Servicio</a>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 Directorio Vecinal - Hecho con ❤️ para la comunidad.</p>
+    </footer>
+</body>
+</html>
